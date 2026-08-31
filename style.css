@@ -16,7 +16,35 @@ body {
   color: var(--fg);
 }
 
-/* nav + hero rules: task 2 */
+.nav {
+  border-bottom: 1px solid rgba(245, 237, 228, 0.1);
+}
+
+.nav-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.nav a:hover {
+  color: var(--fg);
+}
+
 /* menu rules: task 3 */
 /* about rules: task 4 */
 /* footer + responsive rules: task 5 */
